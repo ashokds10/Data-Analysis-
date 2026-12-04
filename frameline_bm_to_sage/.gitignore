@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+
+SageExport.csv
+SO_PROD.xlsx
+Order Entry transactions.xls
